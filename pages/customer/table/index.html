@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Reservation</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="../../../public/logo.png" id="logo-img" alt="Restaurant Logo">
+        </div>
+        <div class="nav-links">
+            <a href="./index.html" class="active">TABLE</a>
+            <a href="../menu/index.html">MENU</a>
+            <a href="../ordre/index.html">ORDER</a>
+            <a href="../profil/index.html">PROFIL</a>
+        </div>
+        <div style="margin-right: 5%;">
+            <a href="#" onclick="logout()">
+                <img src="../../../public/logout.png" alt="Logout" id="logout-icon">
+            </a>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <div class="left-section">
+            <div class="featured-image">
+                <img src="../../../public/images/customer/table.png"
+                    alt="Elegant table setting">
+            </div>
+        </div>
+
+        <div class="right-section">
+            <div class="welcome-text">
+                WELCOME TO THE TABLE RESERVATION PAGE, WHERE YOU CAN EASILY BOOK YOUR DINING EXPERIENCE AT DINEEASE.
+                SELECT YOUR PREFERRED DATE, TIME, AND PARTY SIZE TO SECURE YOUR SPOT. WHETHER YOU'RE CELEBRATING A
+                SPECIAL OCCASION OR PLANNING A CASUAL MEAL, OUR SYSTEM ENSURES A SMOOTH BOOKING PROCESS.
+            </div>
+
+            <div class="select-group">
+                <select id="places" onchange="updateAvailableTables()">
+                    <option value=""  selected>-- places --</option>
+                    <option value="2">2 places</option>
+                    <option value="4">4 places</option>
+                    <option value="6">6 places</option>
+                </select>
+            
+                <select id="floor" onchange="updateAvailableTables()">
+                    <option value=""  selected>-- floor --</option>
+                    <option value="0">Ground Floor</option>
+                    <option value="1">First Floor</option>
+                    <option value="2">Second Floor</option>
+                    <option value="3">3th Floor</option>
+                </select>
+            
+                <select id="special" onchange="updateAvailableTables()">
+                    <option value=""  selected>-- special --</option>
+                    <option value="0">Standard Seat</option>
+                    <option value="1">Special Seat</option>
+                </select>
+            </div>
+            
+            <div class="filter-icon">⚟</div>
+            <div style="text-align-last: center;">
+            <select id="availableTables" style="width: 50%; margin:auto;">
+                <option value="" selected>-- select --</option>
+                <!-- Available tables will be populated here -->
+            </select>
+            </div>
+            <div class="select-group" style="margin-top: 1.5rem;">
+                <select id="date" >
+                    <option value="" disabled selected>-- Date --</option>
+                </select>
+                <select id="timeFrom">
+                    <option value="" disabled selected>-- from --</option>
+                </select>
+                <select id="timeTo">
+                    <option value="" disabled selected>-- to --</option>
+                </select>
+            </div>
+            
+            <button class="reserve-btn" onclick="makeReservation()">RESERVE</button>
+        </div>
+    </div>
+
+</body>
+
+</html>

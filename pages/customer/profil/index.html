@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="../../../public/logo.png" id="logo-img" alt="Restaurant Logo">
+        </div>
+        <div class="nav-links">
+            <a href="../table/index.html">TABLE</a>
+            <a href="../menu/index.html">MENU</a>
+            <a href="../ordre/index.html" >ORDER</a>
+            <a href="./index.html" class="active">PROFIL</a>
+        </div>
+        <div style="margin-right: 5%;">
+            <a href="#" onclick="logout()">
+                <img src="../../../public/logout.png" alt="Logout" id="logout-icon">
+            </a>
+        </div>
+    </nav>
+
+    <div class="profile-container">
+        <h2>Profile</h2>
+        <form id="profileForm" onsubmit="event.preventDefault(); updateProfile();">
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName" required>
+
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Update Profile</button>
+        </form>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waiters List</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="../../../public/logo.png" id="logo-img" alt="Restaurant Logo">
+        </div>
+        <div class="nav-links">
+            <a href="../tables/index.html" >TABLES</a>
+            <a href="../menu/index.html">MENU</a>
+            <a href="./index.html" class="active">WAITERS</a>
+        </div>
+        <div style="margin-right: 5%;">
+            <a href="#" onclick="logout()">
+                <img src="../../../public/logout.png" alt="Logout" id="logout-icon">
+            </a>
+        </div>
+    </nav>
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                    <th>Password</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr id="addRow">
+                    <td><input type="text" id="firstName" placeholder="First Name"></td>
+                    <td><input type="text" id="lastName" placeholder="Last Name"></td>
+                    <td><input type="email" id="email" placeholder="Email"></td>
+                    <td><input type="password" id="password" placeholder="Password"></td>
+                    <td>
+                        <button class="btn btn-add" onclick="addWaiter()">Add Waiter</button>
+                    </td>
+                </tr>
+                <!-- Existing waiters will be added here -->
+            </tbody>
+        </table>
+        <div id="error" class="error"></div>
+    </div>
+
+</body>
+
+</html>

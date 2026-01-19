@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "firstName": "admin",
+        "lastName": "admin",
+        "email": "admin@gmail.com",
+        "password": "admin",
+        "id_type": 4
+    },
+    {
+        "id": 2,
+        "firstName": "manager",
+        "lastName": "test",
+        "email": "manager@gmail.com",
+        "password": "manager",
+        "id_type": 1
+    },
+    {
+        "id": 3,
+        "firstName": "waiter",
+        "lastName": "test",
+        "email": "waiter@gmail.com",
+        "password": "waiter",
+        "id_type": 2
+    },
+    {
+        "id": 4,
+        "firstName": "customer",
+        "lastName": "test",
+        "email": "customer@gmail.com",
+        "password": "customer",
+        "id_type": 3
+    },
+    {
+        "id": 5,
+        "firstName": "hassan",
+        "lastName": "waiter",
+        "email": "ok@fmail.xom",
+        "password": "ok",
+        "id_type": 2
+    },
+    {
+        "id": 6,
+        "firstName": "idrisss",
+        "lastName": "customerr",
+        "email": "idris@gmail.com",
+        "password": "okk",
+        "id_type": 3
+    },
+    {
+        "id": 7,
+        "firstName": "omar",
+        "lastName": "customer",
+        "email": "omar@gmail.com",
+        "password": "omar",
+        "id_type": 3
+    },
+    {
+        "id": 8,
+        "firstName": "salah",
+        "lastName": "customer",
+        "email": "salah@gmail.com",
+        "password": "salah",
+        "id_type": 3
+    },
+    {
+        "id": 9,
+        "firstName": "magaer22",
+        "lastName": "test2",
+        "email": "manager22@gmail.com",
+        "password": "pass2",
+        "id_type": 1
+    },
+    {
+        "id": 10,
+        "firstName": "karim2",
+        "lastName": "waiter2",
+        "email": "karim2@gmail.com",
+        "password": "pass2",
+        "id_type": 2
+    }
+]

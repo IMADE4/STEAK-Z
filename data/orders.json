@@ -1,0 +1,23 @@
+[
+    {
+        "id_order": 1,
+        "id_user": 4,
+        "id_table": 1,
+        "id_waiter": "3",
+        "statut": "serving"
+    },
+    {
+        "id_order": 2,
+        "id_user": 4,
+        "id_table": 1,
+        "id_waiter": "3",
+        "statut": "serving"
+    },
+    {
+        "id_order": 3,
+        "id_user": 11,
+        "id_table": 5,
+        "id_waiter": "3",
+        "statut": "serving"
+    }
+]

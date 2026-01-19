@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "id_order": 1,
+        "id_meal": 1,
+        "quantite": 2
+    },
+    {
+        "id": 2,
+        "id_order": 2,
+        "id_meal": 1,
+        "quantite": 1
+    },
+    {
+        "id": 2,
+        "id_order": 2,
+        "id_meal": 6,
+        "quantite": 1
+    },
+    {
+        "id": 2,
+        "id_order": 2,
+        "id_meal": 7,
+        "quantite": 1
+    },
+    {
+        "id": 5,
+        "id_order": 3,
+        "id_meal": 1,
+        "quantite": 1
+    },
+    {
+        "id": 5,
+        "id_order": 3,
+        "id_meal": 7,
+        "quantite": 1
+    }
+]

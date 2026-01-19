@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Management</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="../../../public/logo.png" id="logo-img" alt="Restaurant Logo">
+        </div>
+        <div class="nav-links">
+            <a href="../tables/index.html">TABLES</a>
+            <a href="./index.html" class="active">MENU</a>
+            <a href="../waiters/index.html">WAITERS</a>
+        </div>
+        <div style="margin-right: 5%;">
+            <a href="#" onclick="logout()">
+                <img src="../../../public/logout.png" alt="Logout" id="logout-icon">
+            </a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Meal Name</th>
+                    <th>Description</th>
+                    <th>Type</th>
+                    <th>Price</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr id="addRow">
+                    <td><input type="text" id="mealName" placeholder="Meal Name"></td>
+                    <td><input type="text" id="description" placeholder="Description"></td>
+                    <td>
+                        <select id="type">
+                            <option value="">Select Type</option>
+                            <option value="starter">Starter</option>
+                            <option value="main">Main</option>
+                            <option value="dessert">Dessert</option>
+                            <option value="drink">Drink</option>
+                        </select>
+                    </td>
+                    <td><input type="number" id="price" placeholder="Price" step="0.01"></td>
+                    <td>
+                        <button class="btn btn-add" onclick="addMeal()">Add Meal</button>
+                    </td>
+                </tr>
+                <!-- Meals will be loaded here -->
+            </tbody>
+        </table>
+        <div id="error" class="error"></div>
+    </div>
+</body>
+
+</html>

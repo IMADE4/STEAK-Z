@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waiters List</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="../../../public/logo.png" id="logo-img" alt="Restaurant Logo">
+        </div>
+        <div class="nav-links">
+            <a href="./index.html" class="active">TABLES</a>
+            <a href="../menu/index.html" >MENU</a>
+            <a href="../waiters/index.html">WAITERS</a>
+        </div>
+        <div style="margin-right: 5%;">
+            <a href="#" onclick="logout()">
+                <img src="../../../public/logout.png" alt="Logout" id="logout-icon">
+            </a>
+        </div>
+    </nav>
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Number</th>
+                    <th>Places</th>
+                    <th>Floor</th>
+                    <th>Special</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr id="addRow">
+                    <td><input type="number" id="tableNumber" placeholder="Table Number" min="1"></td>
+                    <td>
+                        <select id="places">
+                            <option value="">Select Places</option>
+                            <option value="2">2</option>
+                            <option value="4">4</option>
+                            <option value="6">6</option>
+                        </select>
+                    </td>
+                    <td>
+                        <select id="floor">
+                            <option value="">Select Floor</option>
+                            <option value="0">Ground Floor</option>
+                            <option value="1">First</option>
+                            <option value="2">Second</option>
+                            <option value="3">Third</option>
+                        </select>
+                    </td>
+                    <td>
+                        <select id="special">
+                            <option value="">Select Type</option>
+                            <option value="standard">Standard</option>
+                            <option value="special">Special</option>
+                        </select>
+                    </td>
+                    <td>
+                        <button class="btn btn-add" onclick="addTable()">Add Table</button>
+                    </td>
+                </tr>
+                <!-- Existing tables will be added here -->
+            </tbody>
+        </table>
+        <div id="error" class="error"></div>
+    </div>
+
+</body>
+
+</html>

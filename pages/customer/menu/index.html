@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+<nav>
+    <div class="logo">
+        <img src="../../../public/logo.png" id="logo-img" alt="Restaurant Logo">
+    </div>
+    <div class="nav-links">
+        <a href="../table/index.html">TABLE</a>
+        <a href="./index.html" class="active">MENU</a>
+        <a href="../ordre/index.html">ORDER</a>
+        <a href="../profil/index.html">PROFIL</a>
+    </div>
+    <div style="margin-right: 5%;">
+        <a href="#" onclick="logout()">
+            <img src="../../../public/logout.png" alt="Logout" id="logout-icon">
+        </a>
+    </div>
+</nav>
+
+
+    </nav>
+
+    <div class="container">
+        <div class="header-img">
+            <img src="../../../public/images/customer/menu.png"
+                alt="Menu header">
+            <div class="welcome-text">
+                WELCOME TO THE MENU PAGE, WHERE YOU CAN EXPLORE A CURATED SELECTION OF DELICIOUS DISHES. OUR INTUITIVE
+                INTERFACE ALLOWS YOU TO EASILY BROWSE THROUGH CATEGORIES, VIEW DETAILED DESCRIPTIONS, AND CHECK PRICES.
+                WHETHER YOU'RE LOOKING FOR APPETIZERS, MAIN COURSES, DESSERTS, OR BEVERAGES, EVERYTHING IS ORGANIZED FOR A
+                SEAMLESS EXPERIENCE.
+            </div>
+        </div>
+
+        
+
+        <div class="menu-section">
+            <div class="menu" id="menuItems">
+                <!-- Menu items will be added here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <div class="order-section">
+        <span>PRICE: <span id="totalPrice">0</span> MAD</span>
+<input type="text" id="tableNumberDisplay" readonly style="width: 90px;">
+<input type="hidden" id="tableNumber">
+        <button class="order-btn" onclick="placeOrder()">Order</button>
+    </div>
+
+</body>
+
+</html>

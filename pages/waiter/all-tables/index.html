@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unserved Orders</title>
+ <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+<nav>
+    <div class="logo">
+        <img src="../../../public/logo.png" id="logo-img" alt="Restaurant Logo">
+    </div>
+    <div class="nav-links">
+        <a href="./index.html">ALL-TABLES</a>
+        <a href="../my-tables/index.html">MY-TABLES</a>
+    </div>
+    <div style="margin-right: 5%;">
+        <a href="#" onclick="logout()">
+            <img src="../../../public/logout.png" alt="Logout" id="logout-icon">
+        </a>
+    </div>
+</nav>
+
+    <div class="container">
+
+        <div class="header-img">
+            <img src="../../../public/images/waiter/waiters.png" alt="Menu header">
+            <div class="description">
+                ON THIS PAGE, YOU CAN VIEW ALL TABLES THAT HAVEN'T BEEN SERVED YET. QUICKLY PICK AN UNSERVED TABLE AND TAKE
+                CHARGE OF THE ORDERS. ONCE YOU'VE SELECTED A TABLE, HEAD OVER TO THE "MY-TABLES" PAGE TO UPDATE THE TABLE'S
+                STATUS IN REAL TIME.
+            </div>
+        </div>
+
+    
+
+        <div class="orders-header">
+            <div class="order-header-title">Table Number</div>
+            <div class="order-header-title">Order</div>
+            <div class="order-header-title">Price</div>
+            <div class="order-header-title">Status</div>
+        </div>
+
+        <div id="orders-list">
+            <!-- Orders will be populated here -->
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "num_table": 1,
+        "places": 4,
+        "floor": "1",
+        "special": 1
+    },
+    {
+        "id": 2,
+        "num_table": 2,
+        "places": 2,
+        "floor": 1,
+        "special": 0
+    },
+    {
+        "id": 3,
+        "num_table": 3,
+        "places": 6,
+        "floor": 2,
+        "special": 1
+    },
+    {
+        "id": 4,
+        "num_table": 4,
+        "places": 4,
+        "floor": 3,
+        "special": 0
+    },
+    {
+        "id": 5,
+        "num_table": 5,
+        "places": 2,
+        "floor": 0,
+        "special": 1
+    },
+    {
+        "id": 6,
+        "num_table": 6,
+        "places": 6,
+        "floor": 1,
+        "special": 0
+    },
+    {
+        "id": 7,
+        "num_table": 7,
+        "places": 4,
+        "floor": 2,
+        "special": 1
+    },
+    {
+        "id": 8,
+        "num_table": 8,
+        "places": 2,
+        "floor": 3,
+        "special": 0
+    },
+    {
+        "id": 9,
+        "num_table": 9,
+        "places": 6,
+        "floor": 0,
+        "special": 1
+    },
+    {
+        "id": 10,
+        "num_table": 10,
+        "places": 6,
+        "floor": "3",
+        "special": 1
+    }
+]

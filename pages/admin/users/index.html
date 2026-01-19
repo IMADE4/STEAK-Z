@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users Management</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="../../../public/logo.png" id="logo-img" alt="Restaurant Logo">
+        </div>
+        <div class="nav-links">
+            <a href="./index.html" class="active">USERS</a>
+        </div>
+        <div style="margin-right: 5%;">
+            <a href="#" onclick="logout()">
+                <img src="../../../public/logout.png" alt="Logout" id="logout-icon">
+            </a>
+        </div>
+    </nav>
+    <div class="container">
+        <!-- Customers Table -->
+        <h2>Customers</h2>
+        <table id="customersTable">
+            <thead>
+                <tr>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                    <th>Password</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr id="addCustomerRow">
+                    <td><input type="text" id="customerFirstName" placeholder="First Name"></td>
+                    <td><input type="text" id="customerLastName" placeholder="Last Name"></td>
+                    <td><input type="email" id="customerEmail" placeholder="Email"></td>
+                    <td><input type="password" id="customerPassword" placeholder="Password"></td>
+                    <td>
+                        <button class="btn btn-add" onclick="addCustomer()">Add Customer</button>
+                    </td>
+                </tr>
+                <!-- Existing customers will be added here -->
+            </tbody>
+        </table>
+        <div id="customerError" class="error"></div>
+
+        <!-- Managers Table -->
+        <h2>Managers</h2>
+        <table id="managersTable">
+            <thead>
+                <tr>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                    <th>Password</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr id="addManagerRow">
+                    <td><input type="text" id="managerFirstName" placeholder="First Name"></td>
+                    <td><input type="text" id="managerLastName" placeholder="Last Name"></td>
+                    <td><input type="email" id="managerEmail" placeholder="Email"></td>
+                    <td><input type="password" id="managerPassword" placeholder="Password"></td>
+                    <td>
+                        <button class="btn btn-add" onclick="addManager()">Add Manager</button>
+                    </td>
+                </tr>
+                <!-- Existing managers will be added here -->
+            </tbody>
+        </table>
+        <div id="managerError" class="error"></div>
+
+        <!-- Waiters Table -->
+        <h2>Waiters</h2>
+        <table id="waitersTable">
+            <thead>
+                <tr>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                    <th>Password</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr id="addWaiterRow">
+                    <td><input type="text" id="waiterFirstName" placeholder="First Name"></td>
+                    <td><input type="text" id="waiterLastName" placeholder="Last Name"></td>
+                    <td><input type="email" id="waiterEmail" placeholder="Email"></td>
+                    <td><input type="password" id="waiterPassword" placeholder="Password"></td>
+                    <td>
+                        <button class="btn btn-add" onclick="addWaiter()">Add Waiter</button>
+                    </td>
+                </tr>
+                <!-- Existing waiters will be added here -->
+            </tbody>
+        </table>
+        <div id="waiterError" class="error"></div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,121 @@
+[
+    {
+        "id": 1,
+        "name": "Grilled Chicken",
+        "price": 13.99,
+        "description": "Juicy grilled chicken served with a fresh salad.",
+        "type": "starter"
+    },
+    {
+        "id": 2,
+        "name": "Chocolate Cake",
+        "price": 6.99,
+        "description": "Rich and moist chocolate cake with a creamy frosting.",
+        "type": "dessert"
+    },
+    {
+        "id": 3,
+        "name": "Tiramisu",
+        "price": 8,
+        "description": "Classic Italian dessert made with coffee-soaked ladyfingers and mascarpone cheese.",
+        "type": "dessert"
+    },
+    {
+        "id": 4,
+        "name": "Margherita Pizza",
+        "price": 15.99,
+        "description": "Traditional pizza topped with fresh tomatoes, mozzarella cheese, and basil.",
+        "type": "main"
+    },
+    {
+        "id": 5,
+        "name": "Water",
+        "price": 1.5,
+        "description": "Refreshing still or sparkling water.",
+        "type": "drink"
+    },
+    {
+        "id": 6,
+        "name": "Bruschetta",
+        "price": 8.5,
+        "description": "Toasted bread topped with fresh tomatoes, basil, and olive oil.",
+        "type": "starter"
+    },
+    {
+        "id": 7,
+        "name": "Stuffed Mushrooms",
+        "price": 9.75,
+        "description": "Mushrooms stuffed with a savory cheese and herb filling.",
+        "type": "starter"
+    },
+    {
+        "id": 8,
+        "name": "Caesar Salad",
+        "price": 10,
+        "description": "Crisp romaine lettuce with Caesar dressing, croutons, and Parmesan cheese.",
+        "type": "starter"
+    },
+    {
+        "id": 9,
+        "name": "Spaghetti Carbonara",
+        "price": 14.5,
+        "description": "Classic Italian pasta dish with pancetta, egg, and Parmesan cheese.",
+        "type": "main"
+    },
+    {
+        "id": 10,
+        "name": "Grilled Salmon",
+        "price": 18.99,
+        "description": "Fresh salmon fillet grilled to perfection and served with seasonal vegetables.",
+        "type": "main"
+    },
+    {
+        "id": 11,
+        "name": "Beef Steak",
+        "price": 22.5,
+        "description": "Juicy beef steak cooked to your liking and served with fries.",
+        "type": "main"
+    },
+    {
+        "id": 12,
+        "name": "Cheesecake",
+        "price": 7.5,
+        "description": "Creamy cheesecake with a graham cracker crust and a hint of lemon.",
+        "type": "dessert"
+    },
+    {
+        "id": 13,
+        "name": "Ice Cream Sundae",
+        "price": 5.99,
+        "description": "Vanilla ice cream topped with chocolate sauce, whipped cream, and a cherry.",
+        "type": "dessert"
+    },
+    {
+        "id": 14,
+        "name": "Coca-Cola",
+        "price": 2,
+        "description": "Classic refreshing soda.",
+        "type": "drink"
+    },
+    {
+        "id": 15,
+        "name": "Orange Juice",
+        "price": 3.5,
+        "description": "Freshly squeezed orange juice.",
+        "type": "drink"
+    },
+    {
+        "id": 16,
+        "name": "Coffee",
+        "price": 2.5,
+        "description": "Hot brewed coffee made from freshly ground beans.",
+        "type": "drink"
+    },
+    {
+        "id": 17,
+        "name": "Tea",
+        "description": "Tea",
+        "type": "drink",
+        "price": 6
+    }
+]

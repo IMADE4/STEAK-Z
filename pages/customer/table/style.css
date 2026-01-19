@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #f0f0f0;
+}
+
+.nav-links {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+}
+
+.nav-links a {
+    color: #b87d3b;
+    text-decoration: none;
+    font-weight: bold;
+}
+.logo {
+    font-size: 24px;
+    color: #b87d3b;
+    margin-right: 20px;
+}
+#logo-img {
+    width: 50px;
+    height: 50px;
+    margin-left: 50px;
+}
+.main-container {
+    display: flex;
+    min-height: calc(100vh - 60px);
+}
+
+.left-section {
+    width: 33.333%;
+    position: relative;
+}
+
+/* Gold background for top half */
+.left-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 75%;
+    height: 100%;
+    background-color: #fbbf24;
+    z-index: 1;
+}
+
+/* White background for bottom half */
+.left-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 75%;
+    width: 25%;
+    height: 100%;
+    background-color: white;
+    z-index: 1;
+}
+
+.featured-image {
+    position: relative;
+    border: 3px solid #fbbf24;
+    margin: 1rem;
+    z-index: 2;
+    top: 4%;
+    width: 100%;
+    /* Place above the background colors */
+}
+
+.featured-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.right-section {
+    width: 66.667%;
+    padding: 2rem;
+}
+
+.welcome-text {
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    font-weight: bold;
+}
+
+.select-group {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    justify-content: center;
+}
+
+select {
+    padding: 0.5rem;
+    border: 1px solid #b87d3b;
+    border-radius: 4px;
+    color: #b87d3b;
+    min-width: 150px;
+}
+
+.filter-icon {
+    text-align: center;
+    margin: 1.5rem 0;
+    color: #b87d3b;
+    font-size: 1.5rem;
+}
+
+.reserve-btn {
+    display: block;
+    width: 200px;
+    padding: 0.75rem;
+    margin: 2rem auto;
+    background-color: white;
+    border: 2px solid #b87d3b;
+    color: #b87d3b;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.reserve-btn:hover {
+    background-color: #fff8e7;
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+    }
+
+    .select-group {
+        flex-direction: column;
+    }
+}
+#logout-icon {
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+}

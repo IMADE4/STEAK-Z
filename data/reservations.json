@@ -1,0 +1,26 @@
+[
+    {
+        "id_reservation": 1,
+        "id_user": "4",
+        "id_table": "1",
+        "date": "2025-02-09",
+        "heure_debut": "12:00",
+        "heure_fin": "13:00"
+    },
+    {
+        "id_reservation": 2,
+        "id_user": "4",
+        "id_table": "1",
+        "date": "2025-02-13",
+        "heure_debut": "20:00",
+        "heure_fin": "22:00"
+    },
+    {
+        "id_reservation": 3,
+        "id_user": "11",
+        "id_table": "5",
+        "date": "2025-02-13",
+        "heure_debut": "21:00",
+        "heure_fin": "22:00"
+    }
+]
